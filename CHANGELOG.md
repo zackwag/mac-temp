@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.5](https://github.com/zackwag/mac-temp/compare/v1.3.4...v1.3.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** build releases on macos-15 ([#24](https://github.com/zackwag/mac-temp/issues/24)) ([485fda5](https://github.com/zackwag/mac-temp/commit/485fda5248cc330fedafcff08b28da0683fabe9f))
+
 ## [1.3.4](https://github.com/zackwag/mac-temp/compare/v1.3.3...v1.3.4) (2026-11-11)
 
 
