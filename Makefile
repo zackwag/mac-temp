@@ -1,5 +1,6 @@
 CC = clang
 CFLAGS = -fobjc-arc -framework Foundation -framework IOKit
+CLANG_FORMAT = xcrun clang-format
 TARGET = mac-temp
 SOURCE = mac-temp.m
 PREFIX = /usr/local/bin
@@ -30,7 +31,7 @@ release: $(SOURCE)
 	@lipo -info $(TARGET)
 
 format: $(SOURCE)
-	xcrun clang-format -i $(SOURCE)
+	$(CLANG_FORMAT) -i $(SOURCE)
 
 lint: $(SOURCE)
-	xcrun clang-format --dry-run --Werror $(SOURCE)
+	$(CLANG_FORMAT) --dry-run --Werror $(SOURCE)
